@@ -66,8 +66,8 @@ function ConfiguratorHeader({ light = false }: { light?: boolean }) {
 
 function BrandSignature({ className }: { className: string }) {
   return (
-    <div className={`fx-lightleak section-sig ${className}`} data-text="Designed by Muu Sayed">
-      Designed by Muu Sayed
+    <div className={`fx-lightleak section-sig ${className}`} data-text="Designed By MuuSaYed">
+      Designed By MuuSaYed
     </div>
   );
 }
@@ -522,10 +522,10 @@ export default function VantaConfigurator() {
             <div className="co-conf-meta" id="coConfText" />
             <div
               className="fx-lightleak"
-              data-text="Designed by Muu Sayed"
+              data-text="Designed By MuuSaYed"
               style={{ marginTop: '14px', fontSize: '18px' }}
             >
-              Designed by Muu Sayed
+              Designed By MuuSaYed
             </div>
           </div>
         </div>
